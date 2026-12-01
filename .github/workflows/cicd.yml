@@ -47,7 +47,7 @@ jobs:
       - name: Subir los archivos del CV
         uses: actions/upload-pages-artifact@v4
         with:
-          path: './plantilla-cv'
+          path: '.'
 
       - name: Desplegar en la web
         id: deployment
